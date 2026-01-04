@@ -1,0 +1,28 @@
+============================================================
+EMPLOYEE ATTRITION PREDICTION - MODEL EVALUATION RESULTS
+============================================================
+
+
+Model: LOGISTIC_REGRESSION
+------------------------------------------------------------
+Accuracy:  0.8639
+Precision: 0.6400
+Recall:    0.3404
+F1-Score:  0.4444
+
+Confusion Matrix:
+[[238   9]
+ [ 31  16]]
+
+
+Model: DECISION_TREE
+------------------------------------------------------------
+Accuracy:  0.8469
+Precision: 0.5455
+Recall:    0.2553
+F1-Score:  0.3478
+
+Confusion Matrix:
+[[237  10]
+ [ 35  12]]
+
