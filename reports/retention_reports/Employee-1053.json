@@ -1,0 +1,96 @@
+{
+  "employee_ref": "Employee-1053",
+  "risk_score": 0.847550488008319,
+  "risk_level": "HIGH",
+  "top_drivers": [
+    {
+      "feature": "EnvironmentSatisfaction",
+      "impact": 0.16085736037907453,
+      "direction": "decreases"
+    },
+    {
+      "feature": "JobSatisfaction",
+      "impact": 0.1579144126401224,
+      "direction": "decreases"
+    },
+    {
+      "feature": "NumCompaniesWorked",
+      "impact": 0.13568717324791202,
+      "direction": "increases"
+    },
+    {
+      "feature": "Age",
+      "impact": 0.1222344380061511,
+      "direction": "decreases"
+    },
+    {
+      "feature": "DailyRate",
+      "impact": 0.11742078756687416,
+      "direction": "decreases"
+    },
+    {
+      "feature": "BusinessTravel_Travel_Frequently",
+      "impact": 0.10196194271995523,
+      "direction": "increases"
+    },
+    {
+      "feature": "Department_Research & Development",
+      "impact": 0.10196194271995523,
+      "direction": "increases"
+    },
+    {
+      "feature": "EducationField_Life Sciences",
+      "impact": 0.10196194271995523,
+      "direction": "increases"
+    }
+  ],
+  "retention_analysis": {
+    "risk_score": 0.847550488008319,
+    "risk_level": "HIGH",
+    "actions": [
+      {
+        "action_id": "manager_coaching",
+        "title": "Manager 1:1 and Role Redesign",
+        "description": "Facilitate deep conversation with manager about job satisfaction and potential role adjustments",
+        "priority": 1,
+        "cost_tier": "LOW",
+        "expected_effect": "Addresses underlying dissatisfaction and explores role fit improvements",
+        "triggered_by": [
+          "JobSatisfaction",
+          "EnvironmentSatisfaction",
+          "RelationshipSatisfaction"
+        ],
+        "rationale": "Low satisfaction scores indicate misalignment that needs immediate attention"
+      },
+      {
+        "action_id": "travel_reduction",
+        "title": "Business Travel Optimization",
+        "description": "Review travel requirements and explore virtual alternatives where possible",
+        "priority": 2,
+        "cost_tier": "LOW",
+        "expected_effect": "Reduces travel fatigue and time away from family",
+        "triggered_by": [
+          "BusinessTravel_Travel_Frequently"
+        ],
+        "rationale": "Frequent travel creates work-life imbalance and family stress"
+      }
+    ],
+    "summary": "HIGH attrition risk detected - immediate action recommended. 2 retention strategies identified. Primary concern: EnvironmentSatisfaction."
+  },
+  "counterfactual_analysis": {
+    "original_score": 0.8475504880083188,
+    "target_score": 0.4,
+    "new_score": 3.154311181880547e-48,
+    "changes": [
+      {
+        "feature": "MonthlyIncome",
+        "old_value": -0.9678100151560091,
+        "new_value": 1000,
+        "change_type": "increase",
+        "note": "Increase MonthlyIncome by 1000.97 (from -0.97 to 1000)"
+      }
+    ],
+    "success": true,
+    "tried": 2
+  }
+}

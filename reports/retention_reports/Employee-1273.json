@@ -1,0 +1,82 @@
+{
+  "employee_ref": "Employee-1273",
+  "risk_score": 0.963613990424389,
+  "risk_level": "HIGH",
+  "top_drivers": [
+    {
+      "feature": "JobInvolvement",
+      "impact": 0.20108065313990864,
+      "direction": "decreases"
+    },
+    {
+      "feature": "Education",
+      "impact": 0.15104883516660114,
+      "direction": "decreases"
+    },
+    {
+      "feature": "DistanceFromHome",
+      "impact": 0.14579349924857385,
+      "direction": "increases"
+    },
+    {
+      "feature": "TotalWorkingYears",
+      "impact": 0.10821042559935266,
+      "direction": "decreases"
+    },
+    {
+      "feature": "Age",
+      "impact": 0.10647442728298656,
+      "direction": "decreases"
+    },
+    {
+      "feature": "YearsInCurrentRole",
+      "impact": 0.0965485376072241,
+      "direction": "decreases"
+    },
+    {
+      "feature": "YearsWithCurrManager",
+      "impact": 0.095879472517459,
+      "direction": "decreases"
+    },
+    {
+      "feature": "MonthlyIncome",
+      "impact": 0.09496414943789412,
+      "direction": "decreases"
+    }
+  ],
+  "retention_analysis": {
+    "risk_score": 0.963613990424389,
+    "risk_level": "HIGH",
+    "actions": [
+      {
+        "action_id": "compensation_review",
+        "title": "Compensation Benchmarking",
+        "description": "Review salary against market rates and consider adjustment or bonus",
+        "priority": 1,
+        "cost_tier": "HIGH",
+        "expected_effect": "Ensures competitive compensation and demonstrates recognition of value",
+        "triggered_by": [
+          "MonthlyIncome"
+        ],
+        "rationale": "Below-market compensation is a primary driver of voluntary turnover"
+      }
+    ],
+    "summary": "HIGH attrition risk detected - immediate action recommended. 1 retention strategy identified. Primary concern: JobInvolvement."
+  },
+  "counterfactual_analysis": {
+    "original_score": 0.963613990424389,
+    "target_score": 0.4,
+    "new_score": 1.4698045663663077e-47,
+    "changes": [
+      {
+        "feature": "MonthlyIncome",
+        "old_value": -1.166444301186592,
+        "new_value": 1000,
+        "change_type": "increase",
+        "note": "Increase MonthlyIncome by 1001.17 (from -1.17 to 1000)"
+      }
+    ],
+    "success": true,
+    "tried": 2
+  }
+}

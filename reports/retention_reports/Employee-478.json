@@ -1,0 +1,78 @@
+{
+  "employee_ref": "Employee-478",
+  "risk_score": 0.972779274519181,
+  "risk_level": "HIGH",
+  "top_drivers": [
+    {
+      "feature": "cat__OverTime_Yes",
+      "impact": 0.2448383490284398,
+      "direction": "increases",
+      "contribution": 1.797024576651427,
+      "value": 1.0
+    },
+    {
+      "feature": "cat__BusinessTravel_Travel_Frequently",
+      "impact": 0.21105461437755257,
+      "direction": "increases",
+      "contribution": 1.5490642317968601,
+      "value": 1.0
+    },
+    {
+      "feature": "cat__JobRole_Sales Representative",
+      "impact": 0.1260017906326378,
+      "direction": "increases",
+      "contribution": 0.9248073897224179,
+      "value": 1.0
+    },
+    {
+      "feature": "num__EnvironmentSatisfaction",
+      "impact": 0.09945000169499245,
+      "direction": "increases",
+      "contribution": 0.7299269003532144,
+      "value": -1.5776215722063986
+    },
+    {
+      "feature": "num__Age",
+      "impact": 0.09725372568050232,
+      "direction": "increases",
+      "contribution": 0.7138070319142618,
+      "value": -1.7438284611759653
+    },
+    {
+      "feature": "cat__MaritalStatus_Single",
+      "impact": 0.09374763714815458,
+      "direction": "increases",
+      "contribution": 0.6880736152107667,
+      "value": 1.0
+    },
+    {
+      "feature": "num__TotalWorkingYears",
+      "impact": 0.07547965958487161,
+      "direction": "increases",
+      "contribution": 0.5539932933281717,
+      "value": -1.0726746626292767
+    },
+    {
+      "feature": "num__DistanceFromHome",
+      "impact": 0.0521742218528489,
+      "direction": "decreases",
+      "contribution": -0.3829398429996058,
+      "value": -1.0222188652589617
+    }
+  ],
+  "retention_analysis": {
+    "risk_score": 0.972779274519181,
+    "risk_level": "HIGH",
+    "actions": [],
+    "summary": "HIGH attrition risk detected. No specific retention actions matched current feature profile."
+  },
+  "counterfactual_analysis": {
+    "original_score": 0.972779274519181,
+    "target_score": 0.4,
+    "new_score": 0.972779274519181,
+    "changes": [],
+    "success": false,
+    "tried": 0,
+    "error": "\"None of [Index(['BusinessTravel', 'Department', 'EducationField', 'Gender', 'JobRole',\\n       'MaritalStatus', 'Over18', 'OverTime'],\\n      dtype='object')] are in the [columns]\""
+  }
+}

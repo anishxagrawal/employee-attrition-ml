@@ -1,0 +1,84 @@
+{
+  "employee_ref": "Employee-1439",
+  "risk_score": 0.854942586871514,
+  "risk_level": "HIGH",
+  "top_drivers": [
+    {
+      "feature": "RelationshipSatisfaction",
+      "impact": 0.15793162705468913,
+      "direction": "decreases"
+    },
+    {
+      "feature": "EnvironmentSatisfaction",
+      "impact": 0.1557080083402892,
+      "direction": "decreases"
+    },
+    {
+      "feature": "JobSatisfaction",
+      "impact": 0.1528592699922154,
+      "direction": "decreases"
+    },
+    {
+      "feature": "Age",
+      "impact": 0.1290796410894993,
+      "direction": "decreases"
+    },
+    {
+      "feature": "DailyRate",
+      "impact": 0.103574857070775,
+      "direction": "decreases"
+    },
+    {
+      "feature": "JobInvolvement",
+      "impact": 0.10345070496187217,
+      "direction": "decreases"
+    },
+    {
+      "feature": "BusinessTravel_Travel_Rarely",
+      "impact": 0.0986979457453299,
+      "direction": "increases"
+    },
+    {
+      "feature": "Department_Sales",
+      "impact": 0.0986979457453299,
+      "direction": "increases"
+    }
+  ],
+  "retention_analysis": {
+    "risk_score": 0.854942586871514,
+    "risk_level": "HIGH",
+    "actions": [
+      {
+        "action_id": "manager_coaching",
+        "title": "Manager 1:1 and Role Redesign",
+        "description": "Facilitate deep conversation with manager about job satisfaction and potential role adjustments",
+        "priority": 1,
+        "cost_tier": "LOW",
+        "expected_effect": "Addresses underlying dissatisfaction and explores role fit improvements",
+        "triggered_by": [
+          "JobSatisfaction",
+          "EnvironmentSatisfaction",
+          "RelationshipSatisfaction"
+        ],
+        "rationale": "Low satisfaction scores indicate misalignment that needs immediate attention"
+      }
+    ],
+    "summary": "HIGH attrition risk detected - immediate action recommended. 1 retention strategy identified. Primary concern: RelationshipSatisfaction."
+  },
+  "counterfactual_analysis": {
+    "original_score": 0.854942586871514,
+    "target_score": 0.4,
+    "new_score": 3.537484531525042e-48,
+    "changes": [
+      {
+        "feature": "MonthlyIncome",
+        "old_value": -0.4609056358701711,
+        "new_value": 1000,
+        "change_type": "increase",
+        "note": "Increase MonthlyIncome by 1000.46 (from -0.46 to 1000)"
+      }
+    ],
+    "success": true,
+    "tried": 2
+  }
+}
